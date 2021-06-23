@@ -1,2 +1,2 @@
 Welcome to the ICG_Combined wiki!
-![](file:///D:/NTU/semester1-2/interactive%20computer%20graphics/final%20project/001.png)
+![001](https://user-images.githubusercontent.com/73553472/123142957-97aadf80-d48c-11eb-9be8-ddce28ef5ceb.png)
