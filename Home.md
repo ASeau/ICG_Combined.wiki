@@ -1,4 +1,4 @@
-Welcome to the R09521715 & R09521616 \\ICG2021_ProjectB wiki!
+Welcome to the R09521715 & R09521616 \\ICG2021_ProjectC wiki!
 
 # Contents 
 
